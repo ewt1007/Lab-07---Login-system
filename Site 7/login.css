@@ -1,0 +1,14 @@
+body {
+	background-color: #87CEEB;
+}
+
+.center_box {
+	justify-content: center;
+	align-items: center;
+	border: 3px solid green; 
+	width:200px;
+	text-align:center;
+	margin-inline: auto;
+	max-width: fit-content;
+	padding: 25px;
+}
